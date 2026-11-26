@@ -1,10 +1,10 @@
 # Changelog
 
-## 1.0.1 - 2026-11-27
+## 1.0.1 - 2026-11-26
 
 - Museen mit einer Koordinate außerhalb Deutschlands erscheinen nicht mehr. Am 26.11.2026 betraf das zehn Einträge in Frankreich, der Schweiz, Polen und Luxemburg. Museen ohne Koordinate bleiben im Bestand.
 
-## 1.0.0 - 2026-11-27
+## 1.0.0 - 2026-11-26
 
 Erste veröffentlichte Version.
 
