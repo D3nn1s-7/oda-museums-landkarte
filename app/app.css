@@ -1,0 +1,266 @@
+/* Museums-Landkarte Deutschland: Fachstil */
+
+.ml-kpi-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ml-kpi-label {
+  font-weight: 600;
+}
+
+.ml-filter-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.ml-filter-selects {
+  grid-column: 1 / -1;
+}
+
+.ml-filter-selects.show,
+.ml-filter-selects.collapsing {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.ml-filter-select {
+  min-width: 0;
+}
+
+.ml-filter-reset:not(:empty) {
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 576px) {
+  .ml-filter-selects { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+}
+
+@media (min-width: 992px) {
+  .ml-filter-row {
+    grid-auto-flow: column;
+    grid-template-columns: minmax(0, 1.45fr);
+    grid-auto-columns: minmax(0, 1fr);
+  }
+
+  .ml-filter-row > .ml-filter-selects { display: contents; }
+}
+
+.ml-map {
+  height: 32rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  background: var(--bs-tertiary-bg);
+}
+
+.ml-results {
+  overflow: hidden;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius-lg);
+  background: var(--bs-body-bg);
+}
+
+.ml-results-bar,
+.ml-page-controls,
+.ml-page-size,
+.ml-page-position {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ml-results-bar {
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.ml-page-controls {
+  flex-wrap: wrap;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ml-page-size, .ml-page-position { gap: 0.5rem; }
+.ml-page-size select { width: auto; }
+.ml-page-position { margin-inline-start: auto; }
+
+.ml-page-controls button {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.ml-page-controls button:enabled:hover {
+  background: var(--bs-tertiary-bg);
+}
+
+.ml-table .btn-link {
+  background: transparent;
+}
+
+.ml-table .ml-name {
+  color: var(--bs-link-color);
+}
+
+.ml-table .btn-link:hover,
+.ml-table .btn-link:focus-visible {
+  text-decoration: underline;
+}
+
+.ml-table thead th {
+  background: var(--bs-tertiary-bg);
+}
+
+.ml-table > :not(caption) > * > * {
+  padding: 0.5rem 0.75rem;
+}
+
+.ml-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.ml-results [data-region="table"] > p {
+  margin: 0;
+  padding: 1rem;
+}
+
+@media (max-width: 575.98px) {
+  .ml-results-bar { flex-direction: column; align-items: stretch; gap: 0.4rem; }
+  .ml-page-controls { justify-content: space-between; }
+}
+
+.ml-table .ml-sort {
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+}
+
+.ml-table td,
+.ml-table th {
+  vertical-align: top;
+}
+
+.ml-chart {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.ml-bar-row {
+  display: grid;
+  grid-template-columns: minmax(8rem, 13rem) 1fr 4rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.15rem 0.35rem;
+  border: 0;
+  border-radius: var(--bs-border-radius-sm);
+  background: transparent;
+  color: var(--bs-body-color);
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.ml-bar-row:hover,
+.ml-bar-row:focus-visible {
+  background: var(--bs-tertiary-bg);
+}
+
+.ml-bar-track {
+  height: 0.7rem;
+  background: var(--bs-secondary-bg);
+  border-radius: 0.35rem;
+  overflow: hidden;
+}
+
+.ml-bar {
+  display: block;
+  height: 100%;
+  background: var(--bs-primary);
+}
+
+.ml-bar-none .ml-bar {
+  background: var(--bs-secondary);
+}
+
+.ml-bar-selected .ml-bar {
+  background: var(--bs-warning);
+}
+
+.ml-bar-selected .ml-bar-label {
+  font-weight: 700;
+}
+
+.ml-bar-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaflet-container.ml-map-outline {
+  background: #dbe9f2;
+}
+
+.ml-map-note {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--bs-border-radius-sm);
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.8rem;
+}
+
+.ml-name {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ml-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.ml-photo {
+  margin: 0;
+}
+
+.ml-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: var(--bs-border-radius-sm);
+  background: var(--bs-secondary-bg);
+}
+
+.ml-photo-missing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--bs-border-radius-sm);
+  background: var(--bs-secondary-bg);
+}
+
+@media (min-width: 992px) {
+  .ml-map { height: 100%; min-height: 29rem; }
+}
+
+@media (max-width: 991.98px) {
+  .ml-map { height: clamp(15rem, 32svh, 23rem); }
+}
+
+@media (max-width: 767.98px) {
+  .ml-table { table-layout: fixed; overflow-wrap: anywhere; }
+  .ml-table th:first-child { width: 65%; }
+  .ml-table tr > :nth-child(n+3) { display: none; }
+
+  .ml-bar-row {
+    grid-template-columns: minmax(6rem, 9rem) 1fr 3rem;
+  }
+}

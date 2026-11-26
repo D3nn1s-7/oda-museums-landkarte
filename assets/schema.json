@@ -1,0 +1,63 @@
+{
+  "$schema": "https://frictionlessdata.io/schemas/table-schema.json",
+  "description": "Ein Eintrag der Museums-Landkarte nach Zusammenführung nach @id (Grunddaten, Datei app/data/museen-grunddaten.json, Feld items).",
+  "fields": [
+    {
+      "name": "id",
+      "title": "Quell-ID",
+      "type": "string",
+      "description": "Stabile IRI des Eintrags im DZT Knowledge Graph, zugleich Primärschlüssel.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "name",
+      "title": "Name",
+      "type": "string",
+      "description": "Anzeigename, bevorzugt deutsch, dann ohne Sprachangabe."
+    },
+    {
+      "name": "schemaMuseum",
+      "title": "schema:Museum",
+      "type": "boolean",
+      "description": "Eintrag trägt den Typ https://schema.org/Museum."
+    },
+    {
+      "name": "categories",
+      "title": "Museumsarten",
+      "type": "array",
+      "description": "Schlüssel der ODTA-Museumsarten: archaeologie, kunst, ethnologie, geschichte, naturwissenschaften, technik."
+    },
+    {
+      "name": "locality",
+      "title": "Ort",
+      "type": "string"
+    },
+    {
+      "name": "postalCode",
+      "title": "PLZ",
+      "type": "string"
+    },
+    {
+      "name": "position",
+      "title": "Koordinate",
+      "type": "object",
+      "description": "{lat, lng} in WGS84 aus demselben Geoknoten oder null."
+    },
+    {
+      "name": "regions",
+      "title": "Reisegebiete",
+      "type": "array",
+      "description": "BKG-Reisegebiete als {id, name}."
+    },
+    {
+      "name": "dztStates",
+      "title": "DZT-Bundesland",
+      "type": "array",
+      "description": "Bundeslandangabe der DZT, nur für den Vergleichstest. Angezeigt wird das berechnete Bundesland."
+    }
+  ],
+  "primaryKey": "id"
+}

@@ -1,0 +1,292 @@
+{
+  "app-entwickler-id": "12343",
+  "app-entwickler-name": "ondics-gmbh",
+  "name-in-url": "museums-landkarte",
+  "name": "Museums-Landkarte Deutschland",
+  "app-version": "1.0.1",
+  "app-package-version": "2",
+  "odas-app-icon": "assets/odas-app-icon.svg",
+  "app-icon": "assets/odas-app-icon.svg",
+  "kurzbeschreibung": "Mehr als 5.000 Museen aus dem DZT Knowledge Graph auf einer Deutschlandkarte, mit Filtern nach Bundesland, Reisegebiet und Museumsart.",
+  "beschreibung": [
+    "_multiline_",
+    "Die Museums-Landkarte Deutschland zeigt mehr als 5.000 Museen aus dem DZT Knowledge Graph. Deutschlandweit können Besucher nach Museumsname, Ort oder PLZ suchen. In einem eingestellten Umkreis durchsucht das Suchfeld die Museumsnamen. Reisegebiet und Museumsart lassen sich weiter eingrenzen. Der Bundeslandvergleich erscheint deutschlandweit und in Regionen mit Museen in mehreren Bundesländern. Auf dem Handy zeigt die Tabelle Name und Ort.",
+    "",
+    "**Für wen ist diese App?** Für Museumsbesucher, Ausflügler und alle, die eine Region über ihre Museen kennenlernen möchten.",
+    "",
+    "## Methodik",
+    "",
+    "- Als Museum zählt jeder Eintrag mit dem Typ schema:Museum oder einer der sechs Museumsarten des ODTA-Vokabulars: Archäologie, Kunst, Ethnologie, Geschichte, Naturwissenschaften, Technik. Namen oder Stichwörter spielen für die Auswahl keine Rolle.",
+    "- Zeilen mit derselben Kennung (@id) werden zu einem Eintrag zusammengeführt. Melden mehrere Datenlieferanten dasselbe Museum unter verschiedenen Kennungen, erscheint es mehrfach.",
+    "- Das Bundesland berechnet die App aus der Koordinate anhand der Ländergrenzen des Bundesamts für Kartographie und Geodäsie (VG250, Stand 01.01.2026). Reisegebiete stammen aus den BKG-Verweisen in den Daten.",
+    "- Portalbetreiber können die App über Ort, Postleitzahl und Umkreis auf eine Region begrenzen. Ohne Angabe zeigt sie ganz Deutschland.",
+    "- Die Zahlen je Bundesland zeigen, wie viele Einträge die Länder an den Knowledge Graph liefern. Sie zeigen nicht, wie viele Museen es dort tatsächlich gibt.",
+    "- Beim Start lädt die App die Grunddaten live. Gelingt das nicht innerhalb von 15 Sekunden, nutzt sie die mitgelieferte vollständige Datenkopie und zeigt deren Datum an. Beschreibung, Fotos und Quellenangaben lädt sie erst beim Öffnen eines Museums.",
+    "- Die App zeigt Fotos mit eigener CC0-, CC-BY- oder CC-BY-SA-Lizenz. Bei CC BY und CC BY-SA muss eine Namensnennung oder ein aussagekräftiger Bildnachweis vorliegen. Am Bild stehen die gelieferten Nachweise sowie Links zur Bildquelle und zur Lizenz. Unklare und eingeschränkte Fotos bleiben ausgeblendet.",
+    "",
+    "## Datenquelle",
+    "",
+    "- **Datenportal:** [Open Data Germany](https://open-data-germany.org/)",
+    "- **Datensatz:** [DZT Knowledge Graph – Zugriffsdokumentation](https://changelog-dzt-kg.readme.io/docs/how-to-access-the-data)",
+    "- **Ressource:** [SPARQL-Schnittstelle](https://proxy.opendatagermany.io/api/ts/v1/kg/sparql), Abruf ausschließlich über das ODAS-/dzt-Relay",
+    "- **Lizenzen der Museumsdaten:** je Eintrag laut Datenlieferant, angezeigt in den Details",
+    "- **Ländergrenzen:** [BKG VG250, Stand 01.01.](https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-stand-01-01-vg250-01-01.html), © BKG (2026) [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf), bearbeitet",
+    "- **Postleitzahlen:** [GeoNames](https://www.geonames.org/), © GeoNames, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+    "",
+    "## Open Data App",
+    "",
+    "Die App ist für den [Open Data App Store](https://open-data-app-store.de/) gemacht. Weitere Apps finden Sie bei [Open Data Apps auf GitHub](https://github.com/open-data-apps). Quellcode: [oda-museums-landkarte](https://github.com/D3nn1s-7/oda-museums-landkarte)."
+  ],
+  "tags-funktion": ["Karte", "Filter", "Suche", "Diagramm"],
+  "tags-dateityp": ["API", "JSON", "SPARQL"],
+  "tags-datenart": ["Museen", "Tourismus", "Kultur"],
+  "screenshots": [
+    "assets/Desktop_Screenshot.png",
+    "assets/Mobile_Screenshot.png"
+  ],
+  "daten": {
+    "beschreibung": "Die App liest Museumsdatensätze des DZT Knowledge Graph als SPARQL-JSON und führt sie nach @id zusammen. Beim Start Grunddaten (Typen, Name, Koordinate, Ort, PLZ, Reisegebiet), beim Öffnen eines Museums Details (Beschreibung, Adresse, Website, Fotos mit Bildnachweis, Herausgeber, Datenlizenz). Das Bundesland berechnet die App aus der Koordinate.",
+    "schema": "assets/schema.json",
+    "beispiel": "Die Quelle liefert SPARQL-JSON-Bindings mit stabiler IRI (id), RDF-Typ, Name mit Sprachangabe, Geoknoten mit Breite und Länge, Ort, PLZ und BKG-Reisegebiet. Daraus entsteht je Museum ein Eintrag mit id, name, categories, locality, postalCode, position, regions und dem berechneten Bundesland.",
+    "beispiel-url": "https://proxy.opendatagermany.io/api/ts/v1/kg/sparql"
+  },
+  "branding-css": "",
+  "api-version": "1",
+  "odas-services": ["tourismus-odg"],
+  "instanz-config": {
+    "seitentitel": {
+      "label": "Seitentitel",
+      "category": "allgemein",
+      "hilfe": "Titel im Browser-Tab.",
+      "default": "Museums-Landkarte Deutschland",
+      "format": {
+        "typ": "string",
+        "laenge": 80
+      },
+      "erforderlich": "ja"
+    },
+    "titel": {
+      "label": "Titel",
+      "category": "allgemein",
+      "hilfe": "Titel in der Kopfzeile.",
+      "default": "Museums-Landkarte Deutschland",
+      "format": {
+        "typ": "string",
+        "laenge": 80
+      },
+      "erforderlich": "ja"
+    },
+    "icon": {
+      "label": "Portal-Logo",
+      "category": "allgemein",
+      "hilfe": "Logo mit Verweis auf die Startseite.",
+      "default": "{{{odp.logo}}}",
+      "format": {
+        "typ": "image",
+        "hoehe": 100,
+        "breite": 300
+      },
+      "erforderlich": "ja"
+    },
+    "kontakt": {
+      "label": "Kontakt",
+      "category": "kontakt-rechtliches",
+      "hilfe": "Kontaktangaben des Portalbetreibers.",
+      "default": [
+        "_multiline_",
+        "Fragen zur App richten Sie bitte an den Portalbetreiber.",
+        "",
+        "- Tel.: [{{odp.anbieter.tel}}](tel:{{odp.anbieter.tel}})",
+        "- E-Mail: [{{odp.anbieter.email}}](mailto:{{odp.anbieter.email}})"
+      ],
+      "format": {
+        "typ": "markdown"
+      },
+      "erforderlich": "ja"
+    },
+    "beschreibung": {
+      "label": "Beschreibung",
+      "category": "beschreibung",
+      "hilfe": "Inhalt der Seite Über diese App.",
+      "default": [
+        "_multiline_",
+        "Die Museums-Landkarte Deutschland zeigt mehr als 5.000 Museen aus dem DZT Knowledge Graph. Deutschlandweit können Besucher nach Museumsname, Ort oder PLZ suchen. In einem eingestellten Umkreis durchsucht das Suchfeld die Museumsnamen. Reisegebiet und Museumsart lassen sich weiter eingrenzen. Der Bundeslandvergleich erscheint deutschlandweit und in Regionen mit Museen in mehreren Bundesländern. Auf dem Handy zeigt die Tabelle Name und Ort.",
+        "",
+        "**Für wen ist diese App?** Für Museumsbesucher, Ausflügler und alle, die eine Region über ihre Museen kennenlernen möchten.",
+        "",
+        "## Methodik",
+        "",
+        "- Als Museum zählt jeder Eintrag mit dem Typ schema:Museum oder einer der sechs Museumsarten des ODTA-Vokabulars: Archäologie, Kunst, Ethnologie, Geschichte, Naturwissenschaften, Technik. Namen oder Stichwörter spielen für die Auswahl keine Rolle.",
+        "- Zeilen mit derselben Kennung (@id) werden zu einem Eintrag zusammengeführt. Melden mehrere Datenlieferanten dasselbe Museum unter verschiedenen Kennungen, erscheint es mehrfach.",
+        "- Das Bundesland berechnet die App aus der Koordinate anhand der Ländergrenzen des Bundesamts für Kartographie und Geodäsie (VG250, Stand 01.01.2026). Reisegebiete stammen aus den BKG-Verweisen in den Daten.",
+        "- Portalbetreiber können die App über Ort, Postleitzahl und Umkreis auf eine Region begrenzen. Ohne Angabe zeigt sie ganz Deutschland.",
+        "- Die Zahlen je Bundesland zeigen, wie viele Einträge die Länder an den Knowledge Graph liefern. Sie zeigen nicht, wie viele Museen es dort tatsächlich gibt.",
+        "- Beim Start lädt die App die Grunddaten live. Gelingt das nicht innerhalb von 15 Sekunden, nutzt sie die mitgelieferte vollständige Datenkopie und zeigt deren Datum an. Beschreibung, Fotos und Quellenangaben lädt sie erst beim Öffnen eines Museums.",
+        "- Die App zeigt Fotos mit eigener CC0-, CC-BY- oder CC-BY-SA-Lizenz. Bei CC BY und CC BY-SA muss eine Namensnennung oder ein aussagekräftiger Bildnachweis vorliegen. Am Bild stehen die gelieferten Nachweise sowie Links zur Bildquelle und zur Lizenz. Unklare und eingeschränkte Fotos bleiben ausgeblendet.",
+        "",
+        "## Datenquelle",
+        "",
+        "- **Datenportal:** [Open Data Germany](https://open-data-germany.org/)",
+        "- **Datensatz:** [DZT Knowledge Graph – Zugriffsdokumentation](https://changelog-dzt-kg.readme.io/docs/how-to-access-the-data)",
+        "- **Ressource:** [SPARQL-Schnittstelle](https://proxy.opendatagermany.io/api/ts/v1/kg/sparql), Abruf ausschließlich über das ODAS-/dzt-Relay",
+        "- **Lizenzen der Museumsdaten:** je Eintrag laut Datenlieferant, angezeigt in den Details",
+        "- **Ländergrenzen:** [BKG VG250, Stand 01.01.](https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-stand-01-01-vg250-01-01.html), © BKG (2026) [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf), bearbeitet",
+        "- **Postleitzahlen:** [GeoNames](https://www.geonames.org/), © GeoNames, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+        "",
+        "## Open Data App",
+        "",
+        "Die App ist für den [Open Data App Store](https://open-data-app-store.de/) gemacht. Weitere Apps finden Sie bei [Open Data Apps auf GitHub](https://github.com/open-data-apps). Quellcode: [oda-museums-landkarte](https://github.com/D3nn1s-7/oda-museums-landkarte)."
+      ],
+      "format": {
+        "typ": "markdown"
+      },
+      "erforderlich": "ja"
+    },
+    "impressum": {
+      "label": "Impressum",
+      "category": "kontakt-rechtliches",
+      "hilfe": "Anbieterkennzeichnung des Portalbetreibers.",
+      "default": [
+        "_multiline_",
+        "## Anbieter",
+        "",
+        "{{{odp.anbieter.orgName}}}  ",
+        "{{{odp.anbieter.orgUnit}}}",
+        "",
+        "{{odp.anbieter.strasse}}  ",
+        "{{odp.anbieter.plzort}}",
+        "",
+        "Website: [{{odp.anbieter.url}}]({{odp.anbieter.url}})",
+        "",
+        "## Kontakt",
+        "",
+        "Tel.: {{odp.anbieter.tel}}  ",
+        "E-Mail: [{{odp.anbieter.email}}](mailto:{{odp.anbieter.email}})"
+      ],
+      "format": {
+        "typ": "markdown"
+      },
+      "erforderlich": "ja"
+    },
+    "datenschutz": {
+      "label": "Datenschutz",
+      "category": "kontakt-rechtliches",
+      "hilfe": "Datenschutzhinweise passend zu den tatsächlich verwendeten Diensten.",
+      "default": [
+        "_multiline_",
+        "Die App verwendet kein Tracking, setzt keine Cookies und fragt keinen Standort ab. Maßgeblich sind ergänzend die Datenschutzangaben des Portalbetreibers.",
+        "",
+        "Alle für die Darstellung benötigten Programmbibliotheken werden mit der App ausgeliefert. Beim Aufruf werden dafür keine externen Server kontaktiert.",
+        "",
+        "Museumsdaten werden ausschließlich über das `/dzt`-Relay der ODAS-App-Instanz geladen. Der DZT-API-Schlüssel bleibt auf dem Server, der Browser sendet keine direkte Anfrage an den DZT Knowledge Graph. Die lokale Datenkopie und die Ländergrenzen liegen der App bei.",
+        "",
+        "Beim Aufruf kontaktierte Drittanbieter:",
+        "- **OpenStreetMap (`tile.openstreetmap.org`):** Kartenkacheln werden direkt aus dem Browser geladen. Dabei erhält der Kartendienst die IP-Adresse und technische Angaben der Verbindung.",
+        "- **Bildanbieter der Datenlieferanten:** Beim Öffnen der Details eines Museums lädt der Browser dessen Fotos direkt von den jeweiligen Bildservern. Diese erhalten die IP-Adresse und technische Angaben der Verbindung. Ohne Öffnen der Details werden keine Fotos geladen.",
+        "",
+        "Websites von Museen werden erst nach einem Klick auf den Link geöffnet."
+      ],
+      "format": {
+        "typ": "markdown"
+      },
+      "erforderlich": "ja"
+    },
+    "fusszeile": {
+      "label": "Fußzeile",
+      "category": "kontakt-rechtliches",
+      "hilfe": "Angabe des App-Betreibers.",
+      "default": "© {{jahr}} | Entwicklung: {{app.developer.name}} | ODAS: {{odas.betreiber.name}}",
+      "format": {
+        "typ": "string",
+        "laenge": 255
+      },
+      "erforderlich": "ja"
+    },
+    "brandingCSS": {
+      "label": "Zusätzliches Branding-CSS",
+      "category": "sonstiges",
+      "hilfe": "Optionales instanzbezogenes CSS.",
+      "default": "",
+      "format": {
+        "typ": "string",
+        "laenge": 10000
+      },
+      "erforderlich": "nein"
+    },
+    "brandingCSSFile": {
+      "label": "Branding-CSS-Datei",
+      "category": "sonstiges",
+      "hilfe": "Optionale URL zu einer instanzbezogenen CSS-Datei.",
+      "default": "",
+      "format": {
+        "typ": "url",
+        "laenge": 500
+      },
+      "erforderlich": "nein"
+    },
+    "ort": {
+      "label": "Ort oder Region",
+      "category": "sonstiges",
+      "hilfe": "Name der Region für die Anzeige. Leer lassen für ganz Deutschland. Besucher ändern ihn nicht.",
+      "default": "",
+      "format": {
+        "typ": "string",
+        "laenge": 120
+      },
+      "erforderlich": "nein"
+    },
+    "plz": {
+      "label": "Postleitzahl der Region",
+      "category": "sonstiges",
+      "hilfe": "Fünfstellige Postleitzahl als Mittelpunkt des Umkreises. Leer lassen für ganz Deutschland. Besucher ändern sie nicht.",
+      "default": "",
+      "format": {
+        "typ": "string",
+        "laenge": 5
+      },
+      "erforderlich": "nein"
+    },
+    "radiusKm": {
+      "label": "Umkreis in Kilometern",
+      "category": "sonstiges",
+      "hilfe": "Umkreis um die Postleitzahl. Wirkt nur, wenn eine Postleitzahl eingetragen ist.",
+      "default": "25",
+      "format": {
+        "typ": "dropdown",
+        "optionen": ["5", "10", "25", "50", "100"]
+      },
+      "erforderlich": "ja"
+    },
+    "urlDaten": {
+      "label": "URL zum Datensatz",
+      "category": "datenherkunft",
+      "hilfe": "Startseite des Open-Data-Germany-Portals zum DZT Knowledge Graph, kein API-Endpunkt.",
+      "default": "https://open-data-germany.org/",
+      "beispiel": "https://open-data-germany.org/",
+      "format": {
+        "typ": "url",
+        "laenge": 500
+      },
+      "erforderlich": "nein"
+    },
+    "apiurls": {
+      "label": "URLs zu Datenressourcen",
+      "category": "datenherkunft",
+      "hilfe": "Diese App benötigt die Wissensdatenbank-Ressource „DZT Knowledge Graph (SPARQL)“ und liest Museumsdatensätze ausschließlich über das ODAS-DZT-Relay. Ist die Quelle leer oder nicht erreichbar, nutzt die App die mitgelieferte Datenkopie.",
+      "typ": "array",
+      "format": {
+        "typ": "url",
+        "laenge": 500
+      },
+      "urls": [
+        {
+          "name": "dztsparql",
+          "label": "DZT Knowledge Graph (SPARQL)",
+          "default": "https://proxy.opendatagermany.io/api/ts/v1/kg/sparql",
+          "beispiel": "https://proxy.opendatagermany.io/api/ts/v1/kg/sparql",
+          "erforderlich": "nein"
+        }
+      ]
+    }
+  }
+}

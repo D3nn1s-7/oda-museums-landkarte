@@ -1,0 +1,69 @@
+{
+  "seitentitel": "Museums-Landkarte Deutschland",
+  "titel": "Museums-Landkarte Deutschland",
+  "icon": "logo_ondics.png",
+  "kontakt": [
+    "_multiline_",
+    "<p>Fragen zur App richten Sie bitte an Ondics GmbH.</p>",
+    "<p>Telefon: <a href='tel:+49711310093100'>0711 31009-3100</a><br>E-Mail: <a href='mailto:info@ondics.de'>info@ondics.de</a></p>"
+  ],
+  "beschreibung": [
+    "_multiline_",
+    "<p>Die Museums-Landkarte Deutschland zeigt mehr als 5.000 Museen aus dem DZT Knowledge Graph. Deutschlandweit können Besucher nach Museumsname, Ort oder PLZ suchen. In einem eingestellten Umkreis durchsucht das Suchfeld die Museumsnamen. Reisegebiet und Museumsart lassen sich weiter eingrenzen. Der Bundeslandvergleich erscheint deutschlandweit und in Regionen mit Museen in mehreren Bundesländern. Auf dem Handy zeigt die Tabelle Name und Ort.</p>",
+    "<p><strong>Für wen ist diese App?</strong> Für Museumsbesucher, Ausflügler und alle, die eine Region über ihre Museen kennenlernen möchten.</p>",
+    "<h2>Methodik</h2>",
+    "<ul>",
+    "<li>Als Museum zählt jeder Eintrag mit dem Typ schema:Museum oder einer der sechs Museumsarten des ODTA-Vokabulars: Archäologie, Kunst, Ethnologie, Geschichte, Naturwissenschaften, Technik. Namen oder Stichwörter spielen für die Auswahl keine Rolle.</li>",
+    "<li>Zeilen mit derselben Kennung (@id) werden zu einem Eintrag zusammengeführt. Melden mehrere Datenlieferanten dasselbe Museum unter verschiedenen Kennungen, erscheint es mehrfach.</li>",
+    "<li>Das Bundesland berechnet die App aus der Koordinate anhand der Ländergrenzen des Bundesamts für Kartographie und Geodäsie (VG250, Stand 01.01.2026). Reisegebiete stammen aus den BKG-Verweisen in den Daten.</li>",
+    "<li>Portalbetreiber können die App über Ort, Postleitzahl und Umkreis auf eine Region begrenzen. Ohne Angabe zeigt sie ganz Deutschland.</li>",
+    "<li>Die Zahlen je Bundesland zeigen, wie viele Einträge die Länder an den Knowledge Graph liefern. Sie zeigen nicht, wie viele Museen es dort tatsächlich gibt.</li>",
+    "<li>Beim Start lädt die App die Grunddaten live. Gelingt das nicht innerhalb von 15 Sekunden, nutzt sie die mitgelieferte vollständige Datenkopie und zeigt deren Datum an. Beschreibung, Fotos und Quellenangaben lädt sie erst beim Öffnen eines Museums.</li>",
+    "<li>Die App zeigt Fotos mit eigener CC0-, CC-BY- oder CC-BY-SA-Lizenz. Bei CC BY und CC BY-SA muss eine Namensnennung oder ein aussagekräftiger Bildnachweis vorliegen. Am Bild stehen die gelieferten Nachweise sowie Links zur Bildquelle und zur Lizenz. Unklare und eingeschränkte Fotos bleiben ausgeblendet.</li>",
+    "</ul>",
+    "<h2>Datenquelle</h2>",
+    "<ul>",
+    "<li><strong>Datenportal:</strong> <a href=\"https://open-data-germany.org/\" target=\"_blank\" rel=\"noopener\">Open Data Germany</a></li>",
+    "<li><strong>Datensatz:</strong> <a href=\"https://changelog-dzt-kg.readme.io/docs/how-to-access-the-data\" target=\"_blank\" rel=\"noopener\">DZT Knowledge Graph – Zugriffsdokumentation</a></li>",
+    "<li><strong>Ressource:</strong> <a href=\"https://proxy.opendatagermany.io/api/ts/v1/kg/sparql\" target=\"_blank\" rel=\"noopener\">SPARQL-Schnittstelle</a>, Abruf ausschließlich über das ODAS-/dzt-Relay</li>",
+    "<li><strong>Lizenzen der Museumsdaten:</strong> je Eintrag laut Datenlieferant, angezeigt in den Details</li>",
+    "<li><strong>Ländergrenzen:</strong> <a href=\"https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-1-250-000-stand-01-01-vg250-01-01.html\" target=\"_blank\" rel=\"noopener\">BKG VG250, Stand 01.01.</a>, © BKG (2026) <a href=\"https://www.govdata.de/dl-de/by-2-0\" target=\"_blank\" rel=\"noopener\">dl-de/by-2-0</a>, <a href=\"https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf\" target=\"_blank\" rel=\"noopener\">Datenquellen</a>, bearbeitet</li>",
+    "<li><strong>Postleitzahlen:</strong> <a href=\"https://www.geonames.org/\" target=\"_blank\" rel=\"noopener\">GeoNames</a>, © GeoNames, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a></li>",
+    "</ul>",
+    "<h2>Open Data App</h2>",
+    "<p>Die App ist für den <a href=\"https://open-data-app-store.de/\" target=\"_blank\" rel=\"noopener\">Open Data App Store</a> gemacht. Weitere Apps finden Sie bei <a href=\"https://github.com/open-data-apps\" target=\"_blank\" rel=\"noopener\">Open Data Apps auf GitHub</a>. Quellcode: <a href=\"https://github.com/D3nn1s-7/oda-museums-landkarte\" target=\"_blank\" rel=\"noopener\">oda-museums-landkarte</a>.</p>"
+  ],
+  "impressum": [
+    "_multiline_",
+    "<h2>Anbieter</h2><p>Ondics GmbH</p>",
+    "<p>Blumenstraße 19<br>73728 Esslingen am Neckar</p>",
+    "<p>Website: <a href='https://www.ondics.de/' target='_blank' rel='noopener'>https://www.ondics.de/</a></p>",
+    "<h2>Kontakt</h2><p>Telefon: 0711 31009-3100<br>E-Mail: <a href='mailto:info@ondics.de'>info@ondics.de</a></p>"
+  ],
+  "datenschutz": [
+    "_multiline_",
+    "<p>Die App verwendet kein Tracking, setzt keine Cookies und fragt keinen Standort ab. Maßgeblich sind ergänzend die Datenschutzangaben des Portalbetreibers.</p>",
+    "<p>Alle für die Darstellung benötigten Programmbibliotheken werden mit der App ausgeliefert. Beim Aufruf werden dafür keine externen Server kontaktiert.</p>",
+    "<p>Museumsdaten werden ausschließlich über das <code>/dzt</code>-Relay der ODAS-App-Instanz geladen. Der DZT-API-Schlüssel bleibt auf dem Server, der Browser sendet keine direkte Anfrage an den DZT Knowledge Graph. Die lokale Datenkopie und die Ländergrenzen liegen der App bei.</p>",
+    "<p>Beim Aufruf kontaktierte Drittanbieter:</p>",
+    "<ul>",
+    "<li><strong>OpenStreetMap (<code>tile.openstreetmap.org</code>):</strong> Kartenkacheln werden direkt aus dem Browser geladen. Dabei erhält der Kartendienst die IP-Adresse und technische Angaben der Verbindung.</li>",
+    "<li><strong>Bildanbieter der Datenlieferanten:</strong> Beim Öffnen der Details eines Museums lädt der Browser dessen Fotos direkt von den jeweiligen Bildservern. Diese erhalten die IP-Adresse und technische Angaben der Verbindung. Ohne Öffnen der Details werden keine Fotos geladen.</li>",
+    "</ul>",
+    "<p>Websites von Museen werden erst nach einem Klick auf den Link geöffnet.</p>"
+  ],
+  "fusszeile": "© 2026 | Entwicklung: Ondics GmbH",
+  "brandingCSS": "",
+  "brandingCSSFile": "../assets/branding.css",
+  "ort": "",
+  "plz": "",
+  "radiusKm": "25",
+  "urlDaten": "https://open-data-germany.org/",
+  "apiurls": [
+    {
+      "name": "dztsparql",
+      "label": "DZT Knowledge Graph (SPARQL)",
+      "url": "https://proxy.opendatagermany.io/api/ts/v1/kg/sparql"
+    }
+  ]
+}
